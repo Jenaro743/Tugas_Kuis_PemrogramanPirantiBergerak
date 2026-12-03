@@ -1,0 +1,26 @@
+name: kuis_5520124108
+description: Tugas Kuis Pemrograman Piranti Bergerak - Mohamad Agip Jenaro (5520124108)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  geolocator: ^13.0.1
+  record: ^5.1.2
+  path_provider: ^2.1.4
+  camera: ^0.12.2
+  camera_windows: ^0.3.1
+  cross_file: ^0.3.5+5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
